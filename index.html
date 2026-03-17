@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪吃蛇</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>贪吃蛇</h1>
+  <div id="info">
+    <span>得分: <strong id="score">0</strong></span>
+    <span>最高分: <strong id="best">0</strong></span>
+  </div>
+  <div style="position:relative">
+    <canvas id="board" width="400" height="400"></canvas>
+    <div id="overlay">
+      <div class="msg" id="overlayMsg">按 开始 或 空格键 开始游戏</div>
+      <button id="startBtn">开始</button>
+    </div>
+  </div>
+  <div id="tip">方向键 / WASD 控制方向 · 空格键 暂停/继续</div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
